@@ -1,0 +1,6 @@
+{
+  "name": "OmniView",
+  "description": "A versatile, offline-first image and video viewer inspired by classic software like VLC and IrfanView.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
